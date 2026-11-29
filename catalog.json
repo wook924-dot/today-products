@@ -1,6 +1,22 @@
 [
   {
     "provider": "coupang",
+    "productId": "8431813588",
+    "productName": "아코디언 실리콘 싱크대 물막이 길이조절 물튀김방지 흠착식 접이식 가드 설거지 가림막",
+    "productCode": "쿠팡-191",
+    "productSequence": 191,
+    "productImage": "./media/products/coupang-8431813588.jpg",
+    "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0545643&pageKey=8431813588&itemId=23639875591&vendorItemId=90665303687&traceid=V0-153-06545e7d1f7b70fe&requestid=20261129102410578291393536&token=31850C%7CMIXED&pt=0&slot=6",
+    "categoryName": "주방용품",
+    "priceSnapshot": 9970.0,
+    "title": "설거지 물튀김 막는 실리콘 가드 #shorts",
+    "shortName": "아코디언 실리콘 싱크대 물막이",
+    "videoId": "",
+    "designVersion": "v62",
+    "publishedAt": "2026-11-29T01:24:17.801572+00:00"
+  },
+  {
+    "provider": "coupang",
     "productId": "9689238800",
     "productName": "Soulor 3000A 자동차 배터리 점프스타터 공기주입기 보조배터리 긴급시동 +스마트 점프 케이블, 1개, 6400mAh",
     "productCode": "쿠팡-190",

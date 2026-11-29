@@ -1,6 +1,22 @@
 [
   {
     "provider": "coupang",
+    "productId": "9689238800",
+    "productName": "Soulor 3000A 자동차 배터리 점프스타터 공기주입기 보조배터리 긴급시동 +스마트 점프 케이블, 1개, 6400mAh",
+    "productCode": "쿠팡-190",
+    "productSequence": 190,
+    "productImage": "./media/products/coupang-9689238800.jpg",
+    "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0545643&pageKey=9689238800&itemId=28977866008&vendorItemId=95904350342&traceid=V0-153-69d5b272ade4ae06&clickBeacon=4564a660-eb93-11f1-be60-79f6130940e8%7E3&requestid=20261129102158102286215067&token=31850C%7CMIXED&pt=1&slot=1",
+    "categoryName": "자동차용품",
+    "priceSnapshot": 69000,
+    "title": "차 방전돼도 기다릴 필요 없어요 #shorts",
+    "shortName": "점프스타터 공기주입기 겸용",
+    "videoId": "",
+    "designVersion": "v62",
+    "publishedAt": "2026-11-29T01:22:38.144835+00:00"
+  },
+  {
+    "provider": "coupang",
     "productId": "9740320217",
     "productName": "덴틱스 360도 회전 차량용 컵홀더 테이블 트레이 식탁 거치대",
     "productCode": "쿠팡-189",

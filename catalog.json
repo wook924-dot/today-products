@@ -1,6 +1,22 @@
 [
   {
     "provider": "coupang",
+    "productId": "9423325178",
+    "productName": "Equator 가정용 분리수거함 비닐봉투 거치대 이동형 3단 철제 쓰레기봉투 거치대 빨래바구니 바퀴 철제 이동식 분리수거 트롤리 쓰레기 비닐봉투 걸이 10L20L 종량제 거치대",
+    "productCode": "쿠팡-192",
+    "productSequence": 192,
+    "productImage": "./media/products/coupang-9423325178.jpg",
+    "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0545643&pageKey=9423325178&itemId=28009430602&vendorItemId=93803621773&traceid=V0-153-b86555489271f233&requestid=20261129102830638181841585&token=31850C%7CMIXED&pt=0&slot=9",
+    "categoryName": "생활용품",
+    "priceSnapshot": 41830,
+    "title": "바퀴 달린 분리수거함 #shorts",
+    "shortName": "이동식 철제 분리수거함",
+    "videoId": "",
+    "designVersion": "v62",
+    "publishedAt": "2026-11-29T01:28:37.237271+00:00"
+  },
+  {
+    "provider": "coupang",
     "productId": "8431813588",
     "productName": "아코디언 실리콘 싱크대 물막이 길이조절 물튀김방지 흠착식 접이식 가드 설거지 가림막",
     "productCode": "쿠팡-191",

@@ -1,6 +1,22 @@
 [
   {
     "provider": "coupang",
+    "productId": "9774536937",
+    "productName": "무타공 걸이형 욕실 수납선반 철제 메쉬 바스켓 거울장 하부 화장품 정리함 화장대 다용도 수납바구니",
+    "productCode": "쿠팡-194",
+    "productSequence": 194,
+    "productImage": "./media/products/coupang-9774536937.jpg",
+    "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0545643&pageKey=9774536937&itemId=29259601258&vendorItemId=96189880104&traceid=V0-153-4e5645128f639c21&requestid=20261130195539050119944356&token=31850C%7CMIXED&pt=0&slot=10",
+    "categoryName": "생활용품",
+    "priceSnapshot": 11200,
+    "title": "거울장 밑에 끼우는 바구니 #shorts",
+    "shortName": "거울장 하부 메시 바구니",
+    "videoId": "",
+    "designVersion": "v62",
+    "publishedAt": "2026-11-30T10:55:44.995997+00:00"
+  },
+  {
+    "provider": "coupang",
     "productId": "9828664509",
     "productName": "PVC 식품 등급 접이식 물주머니  욕실 방수 실리콘 욕조 물주머니 청소 도구 비상용 물통 흡입 펌프 욕조 저장 주머니",
     "productCode": "쿠팡-193",

@@ -1,6 +1,22 @@
 [
   {
     "provider": "coupang",
+    "productId": "9828664509",
+    "productName": "PVC 식품 등급 접이식 물주머니  욕실 방수 실리콘 욕조 물주머니 청소 도구 비상용 물통 흡입 펌프 욕조 저장 주머니",
+    "productCode": "쿠팡-193",
+    "productSequence": 193,
+    "productImage": "./media/products/coupang-9828664509.jpg",
+    "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0545643&pageKey=9828664509&itemId=29438579654&vendorItemId=96348174756&traceid=V0-153-f93748f14d0c8b2c&requestid=20261130195419613118047220&token=31850C%7CMIXED&pt=0&slot=6",
+    "categoryName": "생활용품",
+    "priceSnapshot": 30230,
+    "title": "재난 대비 욕조 물주머니 #shorts",
+    "shortName": "욕조 비상용 물주머니",
+    "videoId": "",
+    "designVersion": "v62",
+    "publishedAt": "2026-11-30T10:54:53.225920+00:00"
+  },
+  {
+    "provider": "coupang",
     "productId": "9423325178",
     "productName": "Equator 가정용 분리수거함 비닐봉투 거치대 이동형 3단 철제 쓰레기봉투 거치대 빨래바구니 바퀴 철제 이동식 분리수거 트롤리 쓰레기 비닐봉투 걸이 10L20L 종량제 거치대",
     "productCode": "쿠팡-192",

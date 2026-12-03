@@ -1,6 +1,22 @@
 [
   {
     "provider": "coupang",
+    "productId": "9570512388",
+    "productName": "베베어스 간편 접착식 차량용 후크 봉투 걸이 8p, 블랙 8p",
+    "productCode": "쿠팡-197",
+    "productSequence": 197,
+    "productImage": "./media/products/coupang-9570512388.jpg",
+    "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0545643&pageKey=9570512388&itemId=28564591519&vendorItemId=95509094303&traceid=V0-153-4001bf639e46e713&clickBeacon=a28e5a10-eedc-11f1-ab9f-078d4ab2eca8%7E3&requestid=20261203144441099276378437&token=31850C%7CMIXED&pt=1&slot=5",
+    "categoryName": "자동차용품",
+    "priceSnapshot": 6500,
+    "title": "차 안에 붙이는 작은 후크 #shorts",
+    "shortName": "접착식 차량 후크",
+    "videoId": "",
+    "designVersion": "v62",
+    "publishedAt": "2026-12-03T05:45:16.323022+00:00"
+  },
+  {
+    "provider": "coupang",
     "productId": "7979697607",
     "productName": "엘스토리 LED 3색변환 센서바 확산형 C타입 충전 자석 부착 센서등 모션감지 4Size, 1개",
     "productCode": "쿠팡-195",

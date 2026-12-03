@@ -1,6 +1,22 @@
 [
   {
     "provider": "coupang",
+    "productId": "9785801175",
+    "productName": "홈비 슬라이딩 서랍형 만능활용 이동식 트롤리 선반, 화이트, 6단",
+    "productCode": "쿠팡-198",
+    "productSequence": 198,
+    "productImage": "./media/products/coupang-9785801175.jpg",
+    "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0545643&pageKey=9785801175&itemId=29298510611&vendorItemId=96205358192&traceid=V0-153-914cfbbb5800036d&clickBeacon=d6c470d0-eedc-11f1-9c3d-107775413f4c%7E3&requestid=20261203144608732231042462&token=31850C%7CMIXED&pt=1&slot=1",
+    "categoryName": "홈인테리어",
+    "priceSnapshot": 89900,
+    "title": "서랍처럼 당겨 쓰는 트롤리 #shorts",
+    "shortName": "슬라이딩 서랍형 이동식 트롤리",
+    "videoId": "",
+    "designVersion": "v62",
+    "publishedAt": "2026-12-03T05:46:15.219996+00:00"
+  },
+  {
+    "provider": "coupang",
     "productId": "9570512388",
     "productName": "베베어스 간편 접착식 차량용 후크 봉투 걸이 8p, 블랙 8p",
     "productCode": "쿠팡-197",
